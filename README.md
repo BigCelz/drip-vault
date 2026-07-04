@@ -1,16 +1,81 @@
-# React + Vite
+# DripVault 🛍️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern client-side e-commerce storefront for male fashion and sportswear — jerseys, sneakers, and street style — built with React and JavaScript.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- **React** + **JavaScript** — component architecture and type safety
+- **Tailwind CSS** — utility-first styling with custom design tokens
+- **Paystack** — payment integration at checkout
+- **React Router** — client-side routing
+- **Lucide React** — iconography
+- **React Icons** — iconography
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Storefront
+- **Home** — hero section and featured product highlights
+- **Shop** — product grid with category filtering and search
+- **Cart** — add/remove items, quantity control, running total
+- **Checkout** — order form with Paystack payment integration
+- **Order Confirmation** — post-payment success screen
+- **About** — brand page
+
+### Admin Panel
+- **Auth** — protected admin routes
+- **Dashboard** — store overview
+- **Products** — full CRUD: add, edit, delete products with image preview, category, price, stock status, and form validation
+
+---
+
+## Project Structure
+
+```
+src/
+├── client/
+│   ├── pages/          # Home, Shop, Cart, Checkout, OrderConfirmation, About
+│   ├── components/     # Navbar, Footer, shared UI
+│   └── data/           # products.ts, categories
+├── admin/
+│   ├── pages/          # Dashboard, AdminProducts
+│   ├── components/     # Admin Navbar, Sidebar
+│   └── auth/           # Admin login + route protection
+└── main.tsx
+```
+
+---
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## Payment
+
+Checkout is powered by **Paystack**. To configure:
+
+1. Create an account at [paystack.com](https://paystack.com)
+2. Copy your **public key** from the dashboard
+3. Set it in your environment:
+
+```env
+VITE_PAYSTACK_PUBLIC_KEY=pk_test_xxxxxxxxxxxxxxxx
+```
+
+---
+
+## License
+
+Private client project. All rights reserved.
