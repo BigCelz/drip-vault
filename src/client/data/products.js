@@ -1,0 +1,155 @@
+export const categories = [
+  { id: "jerseys", label: "Jerseys" },
+  { id: "male-fashion", label: "Male Fashion" },
+  { id: "gym-wear", label: "Gym Wear" },
+  { id: "sportswear", label: "Sportswear" },
+  { id: "accessories", label: "Accessories" },
+];
+
+export const products = [
+  // Jerseys
+  {
+    id: 1,
+    name: "FC Barcelona Home Jersey",
+    category: "jerseys",
+    price: 15000,
+    image: "https://images.unsplash.com/photo-1580087256394-dc596e1c8f4f?w=500",
+    description: "Official replica home jersey with breathable fabric.",
+    inStock: true,
+  },
+  {
+    id: 2,
+    name: "Real Madrid Away Jersey",
+    category: "jerseys",
+    price: 14500,
+    image: "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=500",
+    description: "Lightweight away kit with moisture-wicking technology.",
+    inStock: true,
+  },
+  {
+    id: 3,
+    name: "Nigeria Super Eagles Jersey",
+    category: "jerseys",
+    price: 13000,
+    image: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500",
+    description: "Iconic green & white Super Eagles replica jersey.",
+    inStock: true,
+  },
+
+  // Male Fashion
+  {
+    id: 4,
+    name: "Premium Linen Shirt",
+    category: "male-fashion",
+    price: 8500,
+    image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500",
+    description: "Crisp linen shirt perfect for casual and smart-casual looks.",
+    inStock: true,
+  },
+  {
+    id: 5,
+    name: "Slim Fit Chinos",
+    category: "male-fashion",
+    price: 9500,
+    image: "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500",
+    description: "Modern slim fit chinos in a versatile neutral tone.",
+    inStock: true,
+  },
+  {
+    id: 6,
+    name: "Graphic Streetwear Tee",
+    category: "male-fashion",
+    price: 5500,
+    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    description: "Bold graphic tee made from 100% combed cotton.",
+    inStock: true,
+  },
+
+  // Gym Wear
+  {
+    id: 7,
+    name: "Pro Compression Tights",
+    category: "gym-wear",
+    price: 7500,
+    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500",
+    description: "High-performance compression tights for training sessions.",
+    inStock: true,
+  },
+  {
+    id: 8,
+    name: "Dry-Fit Training Tee",
+    category: "gym-wear",
+    price: 6000,
+    image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=500",
+    description: "Ultra-light dry-fit tee designed for intense workouts.",
+    inStock: true,
+  },
+  {
+    id: 9,
+    name: "Gym Shorts Pro",
+    category: "gym-wear",
+    price: 5000,
+    image: "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=500",
+    description: "Flexible gym shorts with side pockets and drawstring waist.",
+    inStock: true,
+  },
+
+  // Sportswear
+  {
+    id: 10,
+    name: "Track Suit Set",
+    category: "sportswear",
+    price: 18000,
+    image: "https://images.unsplash.com/photo-1556906781-9a412961a28b?w=500",
+    description: "Full track suit with zip-up jacket and matching joggers.",
+    inStock: true,
+  },
+  {
+    id: 11,
+    name: "Running Joggers",
+    category: "sportswear",
+    price: 8000,
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    description:
+      "Lightweight joggers built for speed and comfort on the track.",
+    inStock: true,
+  },
+  {
+    id: 12,
+    name: "Zip-Up Hoodie",
+    category: "sportswear",
+    price: 11000,
+    image: "https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=500",
+    description: "Warm zip-up hoodie with kangaroo pocket and ribbed cuffs.",
+    inStock: true,
+  },
+
+  // Accessories
+  {
+    id: 13,
+    name: "Snapback Cap",
+    category: "accessories",
+    price: 3500,
+    image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500",
+    description: "Classic snapback cap with embroidered logo detail.",
+    inStock: true,
+  },
+  {
+    id: 14,
+    name: "Sports Duffel Bag",
+    category: "accessories",
+    price: 12000,
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    description: "Spacious duffel bag with separate shoe compartment.",
+    inStock: true,
+  },
+  {
+    id: 15,
+    name: "Premium Ankle Socks (3-Pack)",
+    category: "accessories",
+    price: 2500,
+    image: "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=500",
+    description: "Cushioned ankle socks with arch support — pack of 3.",
+    inStock: true,
+  },
+];
